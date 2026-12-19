@@ -44,7 +44,7 @@
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^15.0.7",
     "cypress": "^16.6.0",
-    "eslint": "^9.39.2",
+    "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.2",
     "eslint-config-prettier": "^10.2.0",
     "husky": "^9.1.7",
@@ -56,5 +56,10 @@
     "prettier": "^3.10.3",
     "start-server-and-test": "^3.0.13",
     "typescript": "^6.0.3"
+  },
+  "resolutions": {
+    "**/glob": "^14.0.9",
+    "**/test-exclude/minimatch": "^11.0.19",
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.19"
   }
 }
